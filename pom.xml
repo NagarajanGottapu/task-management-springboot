@@ -28,6 +28,7 @@
 	</scm>
 	<properties>
 		<java.version>21</java.version>
+		<sonar.organization>nagarajangottapu</sonar.organization>
 	</properties>
 	<dependencies>
 		<dependency>
